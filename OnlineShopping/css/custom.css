@@ -1,0 +1,13 @@
+@font-face {
+    font-family: "Oswald";
+    src: url(../font/Oswald/Oswald-VariableFont_wght.ttf);
+}
+
+*{
+    font-family: "Oswald";
+}
+
+.logo{
+    width: 150px;
+    height: 80px;
+}
