@@ -6,8 +6,85 @@
 *{
     font-family: "Oswald";
 }
+.logo_color{
+    color: #ff3137;
+}
+
+/* start navbar */
 
 .logo{
     width: 150px;
     height: 80px;
 }
+.page_active{
+    color: #ff0000;
+}
+.nav_hover:hover{
+    color: #ff0000;
+}
+
+/* end navbar */
+
+/* start carousel */
+
+.carousel_img{
+    height: 65vh;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+.carousel_content{
+    left: 10%;
+}
+
+/* end carousel */
+
+/* start service */
+
+.service_icon{
+    width: 60px;
+    height: 60px;
+    margin: 0 auto;
+}
+.service_card{
+    cursor: pointer;
+}
+.service_card:hover{
+    transform: translateY(-5px);
+    transition-duration: .3s;
+}
+/* end service */
+
+
+
+/* start promotion */
+.title_underline{
+    width: 80px;
+    height: 4px;
+    background-color: #ff3137;
+    margin: 10px auto;
+}
+.btn_fav{
+    width: 40px;
+    height: 40px;
+}
+/* end promotion  */
+
+/* start category */
+
+.left_underline{
+    width: 80px;
+    height: 4px;
+    background-color: #ff3137;
+}
+.category_img{
+    filter: brightness(60%);
+}
+.category_card:hover .category_img{
+    transform: scale(1.1);
+    transition-duration: .6s;
+}
+.category_card:hover{
+    transform: translateY(-5px);
+    transition-duration: .3s;
+}
+/* end category */
